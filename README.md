@@ -2,8 +2,6 @@
 
 A simple command-line tool written in Rust that attempts to "crack" a SHA-256 hash using a dictionary (wordlist) attack. It reads passwords line-by-line from a wordlist, hashes each one, and compares it against the target hash.
 
-> ⚠️ **Educational use only.** This tool is intended for learning about hashing, dictionary attacks, and password security. Only use it against hashes and systems you own or have explicit permission to test.
-
 ## Features
 
 - Dictionary-based SHA-256 cracking
